@@ -1,101 +1,101 @@
 rank,name,url,stars,forks,language,license,topics_count,has_homepage,description
-1,codecrafters-io/build-your-own-x,https://github.com/codecrafters-io/build-your-own-x,569675,53149,Markdown,None,6,True,Master programming by recreating your favorite technologies from scratch.
-2,sindresorhus/awesome,https://github.com/sindresorhus/awesome,554032,39122,Markdown / Docs,CC0-1.0,5,False,😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
-3,public-apis/public-apis,https://github.com/public-apis/public-apis,505237,57410,Python,MIT,13,True,A collective list of free APIs
-4,morluto/rea,https://github.com/morluto/rea,502397,120329,TypeScript,MIT,20,True,"Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
-5,freeCodeCamp/freeCodeCamp,https://github.com/freeCodeCamp/freeCodeCamp,460321,46905,TypeScript,BSD-3-Clause,15,True,"freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free."
-6,EbookFoundation/free-programming-books,https://github.com/EbookFoundation/free-programming-books,403915,67362,Python,CC-BY-4.0,5,True,:books: Freely available programming books
+1,codecrafters-io/build-your-own-x,https://github.com/codecrafters-io/build-your-own-x,569680,53149,Markdown,None,6,True,Master programming by recreating your favorite technologies from scratch.
+2,sindresorhus/awesome,https://github.com/sindresorhus/awesome,554037,39122,Markdown / Docs,CC0-1.0,5,False,😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
+3,public-apis/public-apis,https://github.com/public-apis/public-apis,505239,57410,Python,MIT,13,True,A collective list of free APIs
+4,morluto/rea,https://github.com/morluto/rea,502401,120329,TypeScript,MIT,20,True,"Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
+5,freeCodeCamp/freeCodeCamp,https://github.com/freeCodeCamp/freeCodeCamp,460322,46905,TypeScript,BSD-3-Clause,15,True,"freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free."
+6,EbookFoundation/free-programming-books,https://github.com/EbookFoundation/free-programming-books,403915,67361,Python,CC-BY-4.0,5,True,:books: Freely available programming books
 7,openclaw/openclaw,https://github.com/openclaw/openclaw,396347,83234,TypeScript,MIT,7,True,The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 8,donnemartin/system-design-primer,https://github.com/donnemartin/system-design-primer,380660,59538,Python,NOASSERTION,13,False,Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.
 9,nilbuild/developer-roadmap,https://github.com/nilbuild/developer-roadmap,373970,45503,TypeScript,NOASSERTION,18,True,"Interactive roadmaps, guides and other educational content to help developers grow in their careers."
 10,jwasham/coding-interview-university,https://github.com/jwasham/coding-interview-university,365823,85216,Markdown / Docs,CC-BY-SA-4.0,12,False,A complete computer science study plan to become a software engineer.
-11,mattpocock/skills,https://github.com/mattpocock/skills,350297,29711,Shell,MIT,0,True,Skills for Real Engineers. Straight from my .agents directory.
-12,awesome-selfhosted/awesome-selfhosted,https://github.com/awesome-selfhosted/awesome-selfhosted,347029,16182,Markdown / Docs,NOASSERTION,8,True,A list of Free Software network services and web applications which can be hosted on your own servers
+11,mattpocock/skills,https://github.com/mattpocock/skills,350306,29711,Shell,MIT,0,True,Skills for Real Engineers. Straight from my .agents directory.
+12,awesome-selfhosted/awesome-selfhosted,https://github.com/awesome-selfhosted/awesome-selfhosted,347030,16182,Markdown / Docs,NOASSERTION,8,True,A list of Free Software network services and web applications which can be hosted on your own servers
 13,vinta/awesome-python,https://github.com/vinta/awesome-python,340599,29247,Python,NOASSERTION,6,True,"The definitive list that answers ""I want to do X in Python, which tool should I use?"""
-14,obra/superpowers,https://github.com/obra/superpowers,339463,30229,Shell,MIT,8,False,An agentic skills framework & software development methodology that works.
-15,affaan-m/ECC,https://github.com/affaan-m/ECC,324139,47404,JavaScript,MIT,8,True,"The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
-16,deepseek-ai/deepseek-harness,https://github.com/deepseek-ai/deepseek-harness,296459,37294,TypeScript,MIT,4,True,DeepSeek Harness: Everything is a Plugin.
-17,practical-tutorials/project-based-learning,https://github.com/practical-tutorials/project-based-learning,291742,36921,Python,MIT,8,False,Curated list of project-based tutorials
+14,obra/superpowers,https://github.com/obra/superpowers,339470,30229,Shell,MIT,8,False,An agentic skills framework & software development methodology that works.
+15,affaan-m/ECC,https://github.com/affaan-m/ECC,324141,47404,JavaScript,MIT,8,True,"The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+16,deepseek-ai/deepseek-harness,https://github.com/deepseek-ai/deepseek-harness,296465,37294,TypeScript,MIT,4,True,DeepSeek Harness: Everything is a Plugin.
+17,practical-tutorials/project-based-learning,https://github.com/practical-tutorials/project-based-learning,291743,36921,Python,MIT,8,False,Curated list of project-based tutorials
 18,996icu/996.ICU,https://github.com/996icu/996.ICU,277216,20568,Markdown / Docs,NOASSERTION,0,True,Repo for counting stars and contributing. Press F to pay respect to glorious developers.
-19,NousResearch/hermes-agent,https://github.com/NousResearch/hermes-agent,273752,62480,Python,NOASSERTION,13,True,The agent that grows with you
-20,trimstray/the-book-of-secret-knowledge,https://github.com/trimstray/the-book-of-secret-knowledge,266623,15126,Markdown / Docs,MIT,19,False,"A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more."
-21,torvalds/linux,https://github.com/torvalds/linux,257044,66653,C,NOASSERTION,0,False,Linux kernel source tree
-22,react/react,https://github.com/react/react,251454,51913,JavaScript,MIT,6,True,The library for web and native user interfaces.
-23,multica-ai/andrej-karpathy-skills,https://github.com/multica-ai/andrej-karpathy-skills,241657,24049,Markdown / Docs,None,0,False,"A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls."
-24,anomalyco/opencode,https://github.com/anomalyco/opencode,233734,32112,Rust,MIT,0,True,The open source coding agent.
-25,TheAlgorithms/Python,https://github.com/TheAlgorithms/Python,226841,51379,Python,MIT,14,True,All Algorithms implemented in Python
-26,firecrawl/firecrawl,https://github.com/firecrawl/firecrawl,221248,11636,TypeScript,AGPL-3.0,19,True,"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
-27,yt-dlp/yt-dlp,https://github.com/yt-dlp/yt-dlp,216176,19196,Python,Unlicense,7,True,A feature-rich command-line audio/video downloader
-28,DietrichGebert/ponytail,https://github.com/DietrichGebert/ponytail,215085,12599,JavaScript,MIT,10,True,Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-29,n8n-io/n8n,https://github.com/n8n-io/n8n,214423,61890,TypeScript,NOASSERTION,20,True,"Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+19,NousResearch/hermes-agent,https://github.com/NousResearch/hermes-agent,273754,62480,Python,NOASSERTION,13,True,The agent that grows with you
+20,trimstray/the-book-of-secret-knowledge,https://github.com/trimstray/the-book-of-secret-knowledge,266624,15126,Markdown / Docs,MIT,19,False,"A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more."
+21,torvalds/linux,https://github.com/torvalds/linux,257046,66654,C,NOASSERTION,0,False,Linux kernel source tree
+22,react/react,https://github.com/react/react,251455,51913,JavaScript,MIT,6,True,The library for web and native user interfaces.
+23,multica-ai/andrej-karpathy-skills,https://github.com/multica-ai/andrej-karpathy-skills,241658,24049,Markdown / Docs,None,0,False,"A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls."
+24,anomalyco/opencode,https://github.com/anomalyco/opencode,233739,32112,Rust,MIT,0,True,The open source coding agent.
+25,TheAlgorithms/Python,https://github.com/TheAlgorithms/Python,226842,51379,Python,MIT,14,True,All Algorithms implemented in Python
+26,firecrawl/firecrawl,https://github.com/firecrawl/firecrawl,221253,11636,TypeScript,AGPL-3.0,19,True,"Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+27,yt-dlp/yt-dlp,https://github.com/yt-dlp/yt-dlp,216177,19197,Python,Unlicense,7,True,A feature-rich command-line audio/video downloader
+28,DietrichGebert/ponytail,https://github.com/DietrichGebert/ponytail,215089,12600,JavaScript,MIT,10,True,Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+29,n8n-io/n8n,https://github.com/n8n-io/n8n,214426,61891,TypeScript,NOASSERTION,20,True,"Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
 30,ossu/computer-science,https://github.com/ossu/computer-science,213644,26554,HTML,MIT,4,True,🎓 Path to a free self-taught education in Computer Science!
-31,DigitalPlatDev/FreeDomain,https://github.com/DigitalPlatDev/FreeDomain,211482,4744,Markdown,AGPL-3.0,15,True,Free domain registration and practical DNS learning resources for everyone.
+31,DigitalPlatDev/FreeDomain,https://github.com/DigitalPlatDev/FreeDomain,211483,4744,Markdown,AGPL-3.0,15,True,Free domain registration and practical DNS learning resources for everyone.
 32,vuejs/vue,https://github.com/vuejs/vue,210634,33562,TypeScript,MIT,4,True,"This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core"
-33,anthropics/skills,https://github.com/anthropics/skills,208917,24460,Python,None,1,False,Public repository for Agent Skills
-34,massgravel/Microsoft-Activation-Scripts,https://github.com/massgravel/Microsoft-Activation-Scripts,203621,19103,Batchfile,GPL-3.0,16,True,"Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting."
-35,microsoft/markitdown,https://github.com/microsoft/markitdown,202422,15520,Python,MIT,7,False,Python tool for converting files and office documents to Markdown.
+33,anthropics/skills,https://github.com/anthropics/skills,208922,24460,Python,None,1,False,Public repository for Agent Skills
+34,massgravel/Microsoft-Activation-Scripts,https://github.com/massgravel/Microsoft-Activation-Scripts,203623,19103,Batchfile,GPL-3.0,16,True,"Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting."
+35,microsoft/markitdown,https://github.com/microsoft/markitdown,202424,15521,Python,MIT,7,False,Python tool for converting files and office documents to Markdown.
 36,tensorflow/tensorflow,https://github.com/tensorflow/tensorflow,200199,76812,C++,Apache-2.0,8,True,An Open Source Machine Learning Framework for Everyone
-37,avelino/awesome-go,https://github.com/avelino/awesome-go,200045,13863,Go,MIT,6,True,"A curated list of awesome Go frameworks, libraries and software"
+37,avelino/awesome-go,https://github.com/avelino/awesome-go,200045,13864,Go,MIT,6,True,"A curated list of awesome Go frameworks, libraries and software"
 38,trekhleb/javascript-algorithms,https://github.com/trekhleb/javascript-algorithms,196769,30936,JavaScript,MIT,8,False,📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings
-39,521xueweihan/HelloGitHub,https://github.com/521xueweihan/HelloGitHub,195870,13545,Python,None,4,True,":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub."
+39,521xueweihan/HelloGitHub,https://github.com/521xueweihan/HelloGitHub,195875,13545,Python,None,4,True,":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub."
 40,microsoft/vscode,https://github.com/microsoft/vscode,194447,43451,TypeScript,MIT,5,True,Visual Studio Code
-41,ultraworkers/claw-code,https://github.com/ultraworkers/claw-code,194390,106668,Rust,MIT,0,False,"An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention."
+41,ultraworkers/claw-code,https://github.com/ultraworkers/claw-code,194389,106668,Rust,MIT,0,False,"An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention."
 42,ohmyzsh/ohmyzsh,https://github.com/ohmyzsh/ohmyzsh,191292,26496,Shell,MIT,15,True,"🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home."
-43,stablyai/orca,https://github.com/stablyai/orca,190834,12309,TypeScript,MIT,20,True,"Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-44,ollama/ollama,https://github.com/ollama/ollama,190460,19662,Go,MIT,14,True,"Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
-45,Significant-Gravitas/AutoGPT,https://github.com/Significant-Gravitas/AutoGPT,188565,45778,Python,NOASSERTION,20,True,"AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access."
-46,jackfrued/Python-100-Days,https://github.com/jackfrued/Python-100-Days,188218,55594,Jupyter Notebook,None,0,False,Python - 100天从新手到大师
+43,stablyai/orca,https://github.com/stablyai/orca,190851,12309,TypeScript,MIT,20,True,"Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+44,ollama/ollama,https://github.com/ollama/ollama,190463,19662,Go,MIT,14,True,"Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+45,Significant-Gravitas/AutoGPT,https://github.com/Significant-Gravitas/AutoGPT,188566,45778,Python,NOASSERTION,20,True,"AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access."
+46,jackfrued/Python-100-Days,https://github.com/jackfrued/Python-100-Days,188219,55594,Jupyter Notebook,None,0,False,Python - 100天从新手到大师
 47,CyC2018/CS-Notes,https://github.com/CyC2018/CS-Notes,186706,50509,JavaScript,None,8,True,:books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计
 48,getify/You-Dont-Know-JS,https://github.com/getify/You-Dont-Know-JS,184850,33244,Markdown / Docs,NOASSERTION,13,True,A book series (2 published editions) on the JS language.
 49,flutter/flutter,https://github.com/flutter/flutter,181656,31508,Dart,BSD-3-Clause,19,True,Flutter makes it easy and fast to build beautiful apps for mobile and beyond
-50,f/prompts.chat,https://github.com/f/prompts.chat,180194,22873,MDX,NOASSERTION,18,True,"f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy."
+50,f/prompts.chat,https://github.com/f/prompts.chat,180195,22873,MDX,NOASSERTION,18,True,"f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy."
 51,msitarzewski/agency-agents,https://github.com/msitarzewski/agency-agents,176589,28882,Shell,MIT,0,False,"A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables."
 52,github/gitignore,https://github.com/github/gitignore,176554,81890,Markdown / Docs,CC0-1.0,2,False,A collection of useful .gitignore templates
 53,twbs/bootstrap,https://github.com/twbs/bootstrap,175209,78691,JavaScript,MIT,7,True,"The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web."
 54,huggingface/transformers,https://github.com/huggingface/transformers,169945,35522,Python,Apache-2.0,19,True,"🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. "
 55,AUTOMATIC1111/stable-diffusion-webui,https://github.com/AUTOMATIC1111/stable-diffusion-webui,165430,30374,Python,AGPL-3.0,16,False,Stable Diffusion web UI
-56,clash-verge-rev/clash-verge-rev,https://github.com/clash-verge-rev/clash-verge-rev,165354,11832,TypeScript,GPL-3.0,8,True,"A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience"
+56,clash-verge-rev/clash-verge-rev,https://github.com/clash-verge-rev/clash-verge-rev,165356,11832,TypeScript,GPL-3.0,8,True,"A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience"
 57,nextlevelbuilder/ui-ux-pro-max-skill,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill,164803,17286,Python,MIT,19,True,An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-58,langgenius/dify,https://github.com/langgenius/dify,163223,25868,Python,NOASSERTION,19,True,"Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
+58,langgenius/dify,https://github.com/langgenius/dify,163224,25868,Python,NOASSERTION,19,True,"Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
 59,jlevy/the-art-of-command-line,https://github.com/jlevy/the-art-of-command-line,162970,14844,Markdown / Docs,None,6,False,"Master the command line, in one page"
-60,farion1231/cc-switch,https://github.com/farion1231/cc-switch,162052,10520,Rust,MIT,19,True,"A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
+60,farion1231/cc-switch,https://github.com/farion1231/cc-switch,162054,10520,Rust,MIT,19,True,"A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
 61,Graphify-Labs/graphify,https://github.com/Graphify-Labs/graphify,161966,15641,Python,Apache-2.0,20,True,"Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store."
-62,open-webui/open-webui,https://github.com/open-webui/open-webui,161326,23383,Svelte,NOASSERTION,15,True,"User-friendly AI Interface (Supports Ollama, OpenAI API, ...)"
+62,open-webui/open-webui,https://github.com/open-webui/open-webui,161327,23383,Svelte,NOASSERTION,15,True,"User-friendly AI Interface (Supports Ollama, OpenAI API, ...)"
 63,Snailclimb/JavaGuide,https://github.com/Snailclimb/JavaGuide,159904,46055,JavaScript,Apache-2.0,13,True,Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发
 64,anthropics/claude-code,https://github.com/anthropics/claude-code,159500,24761,TypeScript,None,0,True,"Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands."
 65,Genymobile/scrcpy,https://github.com/Genymobile/scrcpy,158368,14476,C,Apache-2.0,10,False,Display and control your Android device
 66,langflow-ai/langflow,https://github.com/langflow-ai/langflow,157347,10503,Python,MIT,6,True,Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
-67,github/spec-kit,https://github.com/github/spec-kit,156000,13993,Python,MIT,7,True,💫 Toolkit to help you get started with SDD or any other process!
+67,github/spec-kit,https://github.com/github/spec-kit,156001,13993,Python,MIT,7,True,💫 Toolkit to help you get started with SDD or any other process!
 68,Comfy-Org/ComfyUI,https://github.com/Comfy-Org/ComfyUI,151716,18257,Python,GPL-3.0,6,True,"The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world."
-69,langchain-ai/langchain,https://github.com/langchain-ai/langchain,150900,25317,Python,MIT,20,True,The agent engineering platform.
-70,harry0703/MoneyPrinterTurbo,https://github.com/harry0703/MoneyPrinterTurbo,149512,24156,Python,MIT,14,False,利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
+69,langchain-ai/langchain,https://github.com/langchain-ai/langchain,150900,25318,Python,MIT,20,True,The agent engineering platform.
+70,harry0703/MoneyPrinterTurbo,https://github.com/harry0703/MoneyPrinterTurbo,149513,24156,Python,MIT,14,False,利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 71,Shubhamsaboo/awesome-llm-apps,https://github.com/Shubhamsaboo/awesome-llm-apps,148330,21906,Python,Apache-2.0,4,True,"100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
 72,airbnb/javascript,https://github.com/airbnb/javascript,148013,26438,JavaScript,MIT,14,False,JavaScript Style Guide
-73,iptv-org/iptv,https://github.com/iptv-org/iptv,146979,8754,TypeScript,Unlicense,5,True,Collection of publicly available IPTV channels from all over the world
-74,ripienaar/free-for-dev,https://github.com/ripienaar/free-for-dev,145792,15851,HTML,None,2,True,"A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev"
+73,iptv-org/iptv,https://github.com/iptv-org/iptv,146980,8754,TypeScript,Unlicense,5,True,Collection of publicly available IPTV channels from all over the world
+74,ripienaar/free-for-dev,https://github.com/ripienaar/free-for-dev,145793,15851,HTML,None,2,True,"A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev"
 75,x1xhlol/system-prompts-and-models-of-ai-tools,https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools,145205,34559,Markdown / Docs,GPL-3.0,20,False,"FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models"
 76,garrytan/gstack,https://github.com/garrytan/gstack,144546,21447,TypeScript,MIT,5,False,"Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents."
 77,vercel/next.js,https://github.com/vercel/next.js,144069,32178,JavaScript,MIT,14,True,The React Framework
 78,yangshun/tech-interview-handbook,https://github.com/yangshun/tech-interview-handbook,144004,16920,TypeScript,MIT,10,True,Curated coding interview preparation materials for busy software engineers
 79,microsoft/PowerToys,https://github.com/microsoft/PowerToys,142455,8772,C,MIT,12,False,Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
-80,ytdl-org/youtube-dl,https://github.com/ytdl-org/youtube-dl,141792,10683,Python,Unlicense,0,True,Command-line program to download videos from YouTube.com and other video sites
-81,VoltAgent/awesome-design-md,https://github.com/VoltAgent/awesome-design-md,141789,15332,Markdown / Docs,MIT,9,True,A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-82,ggml-org/llama.cpp,https://github.com/ggml-org/llama.cpp,139522,27326,C++,MIT,1,True,LLM inference in C/C++
-83,openai/codex,https://github.com/openai/codex,138895,21975,Rust,Apache-2.0,0,False,Coding agent that runs in your terminal
-84,golang/go,https://github.com/golang/go,138314,19613,Go,BSD-3-Clause,4,True,The Go programming language
+80,VoltAgent/awesome-design-md,https://github.com/VoltAgent/awesome-design-md,141792,15332,Markdown / Docs,MIT,9,True,A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+81,ytdl-org/youtube-dl,https://github.com/ytdl-org/youtube-dl,141791,10683,Python,Unlicense,0,True,Command-line program to download videos from YouTube.com and other video sites
+82,ggml-org/llama.cpp,https://github.com/ggml-org/llama.cpp,139523,27326,C++,MIT,1,True,LLM inference in C/C++
+83,openai/codex,https://github.com/openai/codex,138898,21975,Rust,Apache-2.0,0,False,Coding agent that runs in your terminal
+84,golang/go,https://github.com/golang/go,138315,19613,Go,BSD-3-Clause,4,True,The Go programming language
 85,excalidraw/excalidraw,https://github.com/excalidraw/excalidraw,137576,16639,TypeScript,MIT,7,True,Virtual whiteboard for sketching hand-drawn like diagrams
 86,labuladong/fucking-algorithm,https://github.com/labuladong/fucking-algorithm,136154,23458,Markdown,None,8,True,"Crack LeetCode, not only how, but also why. "
-87,rustdesk/rustdesk,https://github.com/rustdesk/rustdesk,135964,22426,Rust,AGPL-3.0,19,True,"An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer."
+87,rustdesk/rustdesk,https://github.com/rustdesk/rustdesk,135967,22427,Rust,AGPL-3.0,19,True,"An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer."
 88,krahets/hello-algo,https://github.com/krahets/hello-algo,133277,15584,Python,NOASSERTION,11,True,"《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现"
-89,shadcn-ui/ui,https://github.com/shadcn-ui/ui,130857,11097,TypeScript,MIT,17,True,"Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own."
-90,Leonxlnx/taste-skill,https://github.com/Leonxlnx/taste-skill,130193,8828,JavaScript,MIT,11,True,"Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
-91,Chalarangelo/30-seconds-of-code,https://github.com/Chalarangelo/30-seconds-of-code,129763,12497,JavaScript,CC-BY-4.0,13,True,Coding articles to level up your development skills
-92,debpalash/VoiceStudio,https://github.com/debpalash/VoiceStudio,129301,14552,Python,AGPL-3.0,19,True,"VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+89,shadcn-ui/ui,https://github.com/shadcn-ui/ui,130858,11097,TypeScript,MIT,17,True,"Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own."
+90,Leonxlnx/taste-skill,https://github.com/Leonxlnx/taste-skill,130195,8828,JavaScript,MIT,11,True,"Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
+91,Chalarangelo/30-seconds-of-code,https://github.com/Chalarangelo/30-seconds-of-code,129764,12497,JavaScript,CC-BY-4.0,13,True,Coding articles to level up your development skills
+92,debpalash/VoiceStudio,https://github.com/debpalash/VoiceStudio,129305,14553,Python,AGPL-3.0,19,True,"VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
 93,Hack-with-Github/Awesome-Hacking,https://github.com/Hack-with-Github/Awesome-Hacking,128434,11176,Markdown / Docs,CC0-1.0,9,False,"A collection of various awesome lists for hackers, pentesters and security researchers"
 94,kubernetes/kubernetes,https://github.com/kubernetes/kubernetes,127757,44596,Go,Apache-2.0,4,True,Production-Grade Container Scheduling and Management
-95,pbakaus/impeccable,https://github.com/pbakaus/impeccable,127568,7780,Rust,Apache-2.0,5,True,"The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
-96,earendil-works/pi,https://github.com/earendil-works/pi,127499,16581,TypeScript,MIT,0,False,"AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+95,pbakaus/impeccable,https://github.com/pbakaus/impeccable,127572,7780,Rust,Apache-2.0,5,True,"The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+96,earendil-works/pi,https://github.com/earendil-works/pi,127500,16581,TypeScript,MIT,0,False,"AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
 97,JuliusBrussee/caveman,https://github.com/JuliusBrussee/caveman,127200,7448,Go,Apache-2.0,10,True,"why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable."
 98,react/react-native,https://github.com/react/react-native,127145,25503,C++,MIT,8,True,A framework for building native applications using React
-99,TauricResearch/TradingAgents,https://github.com/TauricResearch/TradingAgents,126549,24158,TypeScript,Apache-2.0,6,True,TradingAgents: Towards Agentic Finance Research
-100,microsoft/generative-ai-for-beginners,https://github.com/microsoft/generative-ai-for-beginners,125566,67868,Jupyter Notebook,MIT,14,False,"21 Lessons, Get Started Building with Generative AI "
+99,TauricResearch/TradingAgents,https://github.com/TauricResearch/TradingAgents,126550,24158,TypeScript,Apache-2.0,6,True,TradingAgents: Towards Agentic Finance Research
+100,microsoft/generative-ai-for-beginners,https://github.com/microsoft/generative-ai-for-beginners,125567,67868,Jupyter Notebook,MIT,14,False,"21 Lessons, Get Started Building with Generative AI "

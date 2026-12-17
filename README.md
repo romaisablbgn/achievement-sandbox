@@ -2,13 +2,13 @@
 
 An automated Python data analysis tracking the **Top 100 most-starred repositories on GitHub** updated weekly via GitHub Actions to observe patterns in programming languages, repository SEO, and open-source growth.
 
-*Last automatically updated: **2026-12-17 12:27 UTC***
+*Last automatically updated: **2026-12-17 12:35 UTC***
 
 ---
 
 ## Key Takeaways (GitHub SEO & Trends)
-* **Most Dominant Category:** **Python** (26% of the Top 100—driven heavily by curated lists, roadmaps, and educational guides).
-* **Median Star Count:** **178,391 stars** across the Top 100.
+* **Most Dominant Category:** **Python** (26% of the Top 100 driven by curated lists, roadmaps, and educational guides).
+* **Median Star Count:** **178,392 stars** across the Top 100.
 * **Discoverability (Topics):** **88%** of top repositories use searchable repository topics.
 * **External Documentation / Demos:** **73%** link to an external website, docs site, or live demo in their About section.
 
@@ -20,11 +20,11 @@ An automated Python data analysis tracking the **Top 100 most-starred repositori
 
 | Rank | Repository | Stars | Primary Language | Topics Used |
 |---:|---|---:|---|---:|
-| 1 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 569,675 | Markdown | 6 |
-| 2 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 554,032 | Markdown / Docs | 5 |
-| 3 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 505,237 | Python | 13 |
-| 4 | [morluto/rea](https://github.com/morluto/rea) | 502,397 | TypeScript | 20 |
-| 5 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,321 | TypeScript | 15 |
+| 1 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 569,680 | Markdown | 6 |
+| 2 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 554,037 | Markdown / Docs | 5 |
+| 3 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 505,239 | Python | 13 |
+| 4 | [morluto/rea](https://github.com/morluto/rea) | 502,401 | TypeScript | 20 |
+| 5 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,322 | TypeScript | 15 |
 | 6 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403,915 | Python | 5 |
 | 7 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,347 | TypeScript | 7 |
 | 8 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 380,660 | Python | 13 |
