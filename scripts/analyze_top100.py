@@ -4,7 +4,7 @@ import requests
 import pandas as pd
 import matplotlib.pyplot as plt
 
-URL = "https://github.com:>10000&sort=stars&order=desc&per_page=100"
+URL = "https://api.github.com/search/repositories?q=stars:%3E10000&sort=stars&order=desc&per_page=100"
 HEADERS = {"Accept": "application/vnd.github+json"}
 if os.getenv("GITHUB_TOKEN"):
     HEADERS["Authorization"] = f"Bearer {os.getenv('GITHUB_TOKEN')}"
