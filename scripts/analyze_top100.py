@@ -81,7 +81,7 @@ An automated Python data analysis tracking the **Top 100 most-starred repositori
 ---
 
 ## Key Takeaways (GitHub SEO & Trends)
-* **Most Dominant Category:** **{top_lang}** ({top_lang_pct}% of the Top 100—driven heavily by curated lists, roadmaps, and educational guides).
+* **Most Dominant Category:** **{top_lang}** ({top_lang_pct}% of the Top 100 driven by curated lists, roadmaps, and educational guides).
 * **Median Star Count:** **{median_stars:,} stars** across the Top 100.
 * **Discoverability (Topics):** **{with_topics}%** of top repositories use searchable repository topics.
 * **External Documentation / Demos:** **{with_homepage}%** link to an external website, docs site, or live demo in their About section.
