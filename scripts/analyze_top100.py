@@ -65,14 +65,14 @@ def update_readme(df):
     with_homepage = df["has_homepage"].sum()
     median_stars = int(df["stars"].median())
 
-    top10_rows = []
-    for _, row in df.head(10).iterrows():
-        top10_rows.append(
+    top100_rows = []
+    for _, row in df.head(100).iterrows():
+        top100_rows.append(
             f"| {row['rank']} | [{row['name']}]({row['url']}) | {row['stars']:,} | {row['language']} | {row['topics_count']} |"
         )
-    table_md = "\n".join(top10_rows)
+    table_md = "\n".join(top100_rows)
 
-    readme = f"""# GitHub Top 100 Repositories Insights
+    readme = f"""# GitHub Top 100 Repositories
 
 An automated Python data analysis tracking the **Top 100 most-starred repositories on GitHub** updated weekly via GitHub Actions to observe patterns in programming languages, repository SEO, and open-source growth.
 
@@ -80,7 +80,7 @@ An automated Python data analysis tracking the **Top 100 most-starred repositori
 
 ---
 
-## Key Takeaways (GitHub SEO & Trends)
+## SEO & Trend Insights
 * **Most Dominant Category:** **{top_lang}** ({top_lang_pct}% of the Top 100 driven by curated lists, roadmaps, and educational guides).
 * **Median Star Count:** **{median_stars:,} stars** across the Top 100.
 * **Discoverability (Topics):** **{with_topics}%** of top repositories use searchable repository topics.
@@ -90,13 +90,13 @@ An automated Python data analysis tracking the **Top 100 most-starred repositori
 
 ---
 
-## Current Top 10 Most-Starred Repositories
+## Top 100 Most-Starred Repositories
 
 | Rank | Repository | Stars | Primary Language | Topics Used |
 |---:|---|---:|---|---:|
 {table_md}
 
-*(Full dataset available in [`data/top_100_repos.csv`](data/top_100_repos.csv)).*
+*(Full dataset available for download [`data/top_100_repos.csv`](data/top_100_repos.csv)).*
 
 ---
 
